@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rentalbench/storefront",
+	"version": "0.1.0",
+	"title": "RentalBench storefront",
+	"description": "Let customers browse stock and place rental orders.",
+	"category": "widgets",
+	"icon": "store",
+	"textdomain": "rentalbench",
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"editorScript": "rentalbench-storefront-editor"
+}

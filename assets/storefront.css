@@ -1,0 +1,161 @@
+.rentalbench-storefront {
+	--rb-border: color-mix(in srgb, currentColor 28%, transparent);
+	--rb-surface: color-mix(in srgb, currentColor 6%, transparent);
+	color: inherit;
+	overflow-wrap: anywhere;
+}
+
+.rentalbench-storefront [hidden],
+.rentalbench-storefront .rb-notice:empty {
+	display: none;
+}
+
+.rentalbench-storefront :where(nav, .rb-filters) {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-block: 0.75rem;
+}
+
+.rentalbench-storefront :where(button, input, select) {
+	background: var(--rb-surface);
+	border: 1px solid var(--rb-border);
+	border-radius: 0.25rem;
+	color: inherit;
+	font: inherit;
+	max-width: 100%;
+	min-height: 2.75rem;
+	padding: 0.35rem 0.6rem;
+}
+
+.rentalbench-storefront option {
+	background: Canvas;
+	color: CanvasText;
+}
+
+.rentalbench-storefront button {
+	cursor: pointer;
+}
+
+.rentalbench-storefront button:hover {
+	border-color: currentColor;
+}
+
+.rentalbench-storefront .rb-account-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.rentalbench-storefront .rb-google-options:not(:empty) {
+	margin-block-start: 0.75rem;
+}
+
+.rentalbench-storefront .rb-google-button {
+	align-items: center;
+	background: none;
+	border: 0;
+	display: inline-flex;
+	padding: 0;
+}
+
+.rentalbench-storefront .rb-google-button img {
+	display: block;
+	max-inline-size: 100%;
+}
+
+.rentalbench-storefront :focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
+
+.rentalbench-storefront :where(form, label, fieldset) {
+	display: grid;
+	gap: 0.4rem;
+	justify-items: start;
+	min-width: 0;
+}
+
+.rentalbench-storefront :where(form, fieldset) {
+	margin-block: 0.75rem;
+}
+
+.rentalbench-storefront fieldset {
+	border: 1px solid var(--rb-border);
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 0.75rem;
+}
+
+.rentalbench-storefront :where(.rb-products, .rb-cart, .rb-orders) {
+	list-style: none;
+	margin: 0 0 1rem;
+	padding: 0;
+}
+
+.rentalbench-storefront .rb-products {
+	display: grid;
+	gap: 1rem;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+
+.rentalbench-storefront :where(.rb-product, .rb-cart > li, .rb-orders > li) {
+	border: 1px solid var(--rb-border);
+	border-radius: 0.4rem;
+	box-sizing: border-box;
+	padding: 1rem;
+}
+
+.rentalbench-storefront :where(.rb-cart, .rb-orders) {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.rentalbench-storefront .rb-product-photo {
+	display: block;
+	max-width: 100%;
+	max-height: 13rem;
+	object-fit: contain;
+	width: 100%;
+}
+
+.rentalbench-storefront .rb-product-thumbnails {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+	margin-block-start: 0.65rem;
+}
+
+.rentalbench-storefront .rb-product-thumbnails button {
+	block-size: 2.75rem;
+	inline-size: 2.75rem;
+	padding: 0.18rem;
+}
+
+.rentalbench-storefront .rb-product-thumbnails button[aria-pressed="true"] {
+	border-color: currentColor;
+	box-shadow: inset 0 0 0 1px currentColor;
+}
+
+.rentalbench-storefront .rb-product-thumbnails img {
+	block-size: 100%;
+	display: block;
+	inline-size: 100%;
+	object-fit: cover;
+}
+
+.rentalbench-storefront .rb-totals {
+	display: grid;
+	gap: 0.4rem 1rem;
+	grid-template-columns: minmax(0, 1fr) max-content;
+	max-width: 24rem;
+}
+
+.rentalbench-storefront .rb-totals dd {
+	margin: 0;
+}
+
+.rentalbench-storefront .rb-notice {
+	border-inline-start: 3px solid currentColor;
+	padding-inline-start: 0.75rem;
+}

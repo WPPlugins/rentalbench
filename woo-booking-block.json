@@ -1,0 +1,13 @@
+{
+	"apiVersion": 3,
+	"name": "rentalbench/woo-booking",
+	"version": "0.2.0",
+	"title": "RentalBench booking",
+	"description": "Check rental dates and book mapped products.",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"textdomain": "rentalbench",
+	"usesContext": ["postId"],
+	"supports": {"html": false, "multiple": false},
+	"editorScript": "rentalbench-woo-booking-editor"
+}

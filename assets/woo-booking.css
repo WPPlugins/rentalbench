@@ -1,0 +1,69 @@
+.rentalbench-woo-booking {
+	display: grid;
+	gap: 1rem;
+	max-inline-size: 41rem;
+	padding-inline: 1px;
+	margin-block: 1.25rem;
+}
+
+.rentalbench-woo-booking p {
+	margin: 0;
+}
+
+.rentalbench-woo-booking p:empty {
+	display: none;
+}
+
+.rentalbench-woo-booking label {
+	display: grid;
+	gap: 0.25rem;
+	min-inline-size: 0;
+}
+
+.rentalbench-woo-booking input,
+.rentalbench-woo-booking select {
+	box-sizing: border-box;
+	inline-size: 100%;
+	min-inline-size: 0;
+	min-block-size: 2.75rem;
+	padding-inline: 0.5rem;
+	border: 1px solid currentColor;
+	border-radius: 0.25rem;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+}
+
+.rentalbench-woo-dates {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+	gap: 0.75rem;
+}
+
+.rentalbench-woo-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.rentalbench-woo-actions button {
+	min-block-size: 2.75rem;
+	padding: 0.5rem 1rem;
+	font: inherit;
+}
+
+.rentalbench-woo-actions button[value="estimate"] {
+	border: 1px solid currentColor;
+	background: transparent;
+	color: inherit;
+}
+
+.rentalbench-woo-booking :is(button, input, select):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+.rentalbench-woo-actions button:disabled {
+	opacity: 0.55;
+	cursor: default;
+}
